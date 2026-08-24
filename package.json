@@ -1,0 +1,9 @@
+{
+  "name": "jianjuyoupin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "assets": "node scripts/slice-assets.mjs" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "react": "latest", "react-dom": "latest", "sharp": "latest", "vite": "latest" },
+  "devDependencies": {}
+}
